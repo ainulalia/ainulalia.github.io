@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ainul's personal portfolio - Computer Science student, developer and lifelong learner.">
+  <title>Ainul | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#home">✦ Ainul<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a>
+      <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Ainul</span></h1>
+        <h2>Computer Science Student <span class="gold-dot">•</span> Future Developer</h2>
+        <p class="intro">I’m passionate about technology, creative problem-solving, and building useful digital experiences. This is where I share my journey, skills, and projects.</p>
+        <div class="hero-actions">
+          <a class="btn btn-maroon" href="#projects">Explore My Projects ↗</a>
+          <a class="btn btn-outline" href="#contact">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative portfolio illustration">
+        <div class="sun"></div><div class="blob"></div>
+        <div class="code-card">&lt;/&gt;</div>
+        <div class="laptop"><div class="screen"><span>AINUL</span><small>Dream · Learn · Create</small></div><div class="base"></div></div>
+        <div class="sparkle">✦</div><div class="sparkle two">✧</div>
+      </div>
+    </section>
+
+    <section class="about-skills section" id="about">
+      <div class="about-text">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>About <span>Me</span></h2>
+        <p>Hi! I'm Ainul, a Computer Science student at Universiti Teknologi Malaysia (UTM). I enjoy learning how technology works and using my knowledge to create practical solutions.</p>
+        <p>I believe every project is an opportunity to learn something new, improve my skills, and turn ideas into reality.</p>
+      </div>
+      <div class="skills" id="skills">
+        <p class="eyebrow">WHAT I'M LEARNING</p>
+        <h2>My Skills</h2>
+        <div class="skill-list">
+          <span>C++ Programming</span><span>HTML &amp; CSS</span><span>JavaScript</span>
+          <span>Problem Solving</span><span>Teamwork</span><span>Data Engineering</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-heading">
+        <div><p class="eyebrow">WHAT I'VE BEEN WORKING ON</p><h2>Featured <span>Projects</span></h2></div>
+        <p class="heading-note">Learning by building, one project at a time.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-icon blue">🎓</div>
+          <div class="project-content"><p class="tag">C++ · Console Application</p>
+            <h3>Student Academic Performance Assistant</h3>
+            <p>A C++ program concept that helps students calculate weighted assessment scores and GPA, and review academic results.</p>
+            <span class="project-status">Coursework project</span>
+            <a class="project-link" href="projects/student-performance.html">View Project Details ↗</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-icon yellow">📊</div>
+          <div class="project-content"><p class="tag">Data Engineering · Case Study</p>
+            <h3>PayNet DuitNow Data Lifecycle</h3>
+            <p>An exploration of the data engineering lifecycle behind DuitNow, from data generation and storage to transformation and serving.</p>
+            <span class="project-status">Academic presentation</span>
+            <a class="project-link" href="projects/paynet-duitnow.html">View Project Details ↗</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-icon maroon">💻</div>
+          <div class="project-content"><p class="tag">HTML · CSS · JavaScript</p>
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive website to introduce myself, highlight my skills, and showcase my learning journey and projects.</p>
+            <span class="project-status">Personal project</span>
+            <a class="project-link" href="projects/personal-portfolio.html">View Project Details ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2>Have a project or idea?</h2>
+      <p>I'm always happy to learn, collaborate, and connect with others.</p>
+      <!-- Replace the email address below with your own email. -->
+      <a class="btn btn-yellow" href="mailto:your.email@example.com">Email Me ✉</a>
+      <div class="social-links">
+        <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> Ainul. Made with <span>♥</span> and curiosity.</p></footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
+    navLinks.querySelectorAll("a").forEach(link =>
+      link.addEventListener("click", () => navLinks.classList.remove("open"))
+    );
+  </script>
+</body>
+</html>
