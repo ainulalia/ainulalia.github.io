@@ -1,231 +1,436 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Aliaa's personal portfolio - Computer Science student, developer and lifelong learner.">
-  <title>Aliaa | Personal Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Aliaa's personal portfolio - Computer Science student, developer and lifelong learner.">
+
+    <title>Aliaa | Personal Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
-  <header class="navbar">
-    <a class="logo" href="#home">✦ aliaa<span>.</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
-    <nav id="navLinks">
-      <a href="#home">Home</a><a href="#about">About me</a>
-      <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero section" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
-        <h1>Hi, I'm <span>Aliaa</span></h1>
-        <h2>Computer Science Student <span class="gold-dot">•</span> Future Developer</h2>
-        <p class="intro">I’m passionate about technology, creative problem-solving, and building useful digital experiences. This is where I share my journey, skills, and projects.</p>
-        <div class="hero-actions">
-          <a class="btn btn-maroon" href="#projects">Explore My Projects ↗</a>
-          <a class="btn btn-outline" href="#contact">Get In Touch</a>
-        </div>
-      </div>
-      <div class="hero-art" aria-label="Decorative portfolio illustration">
-        <div class="sun"></div><div class="blob"></div>
-        <div class="code-card">&lt;/&gt;</div>
-        <div class="laptop"><div class="screen"><span>ALIA</span><small>Dream · Learn · Create</small></div><div class="base"></div></div>
-        <div class="sparkle">✦</div><div class="sparkle two">✧</div>
-      </div>
-    </section>
+    <!-- NAVIGATION BAR -->
 
-    <section class="about-skills section" id="about">
-      <div class="about-text">
-        <p class="eyebrow">A LITTLE ABOUT ME</p>
-        <h2>About <span>Me</span></h2>
-        <p>Hi! I'm Alia, a Computer Science student at Universiti Teknologi Malaysia (UTM). I enjoy learning how technology works and using my knowledge to create practical solutions.</p>
-        <p>I believe every project is an opportunity to learn something new, improve my skills, and turn ideas into reality.</p>
-      </div>
-      <div class="skills" id="skills">
-        <p class="eyebrow">WHAT I'M LEARNING</p>
-        <h2>My Skills</h2>
-        <div class="skill-list">
-          <span>C++ Programming</span><span>HTML &amp; CSS</span><span>JavaScript</span>
-          <span>Problem Solving</span><span>Teamwork</span><span>Data Engineering</span>
-        </div>
-      </div>
-    </section>
+    <header class="navbar">
 
-    <section class="projects section" id="projects">
-      <div class="section-heading">
-        <div><p class="eyebrow">WHAT I'VE BEEN WORKING ON</p><h2>Featured <span>Projects</span></h2></div>
-        <p class="heading-note">Learning by building, one project at a time.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card">
-          <div class="project-icon blue">🎓</div>
-          <div class="project-content"><p class="tag">C++ · Console Application</p>
-            <h3>Student Academic Performance Assistant</h3>
-            <p>A C++ program concept that helps students calculate weighted assessment scores and GPA, and review academic results.</p>
-            <span class="project-status">Coursework project</span>
-          </div>
-        </article>
-        <section class="projects" id="projects">
+        <a class="logo" href="#home">✦ aliaa<span>.</span></a>
 
-    <div class="section-heading">
-        <p>WHAT I'VE BEEN WORKING ON</p>
-        <h2>Featured Projects</h2>
-        <p>Learning by building, one project at a time.</p>
-    </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav id="navLinks">
+
+            <a href="#home">Home</a>
+            <a href="#about">About me</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </header>
 
 
-    <div class="project-grid">
+    <main>
 
+        <!-- HOME / HERO SECTION -->
 
-        <!-- PROJECT 1: STUDENT ACADEMIC -->
+        <section class="hero section" id="home">
 
-        <a href="projects/student-academic.html"
-           class="project-card">
+            <div class="hero-copy">
 
-            <div class="project-icon">
-                🎓
-            </div>
+                <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
 
-            <div class="project-content">
+                <h1>Hi, I'm <span>Aliaa</span></h1>
 
-                <p class="tag">
-                    C++ · Console Application
+                <h2>
+                    Computer Science Student
+                    <span class="gold-dot">•</span>
+                    Future Developer
+                </h2>
+
+                <p class="intro">
+                    I'm passionate about technology, creative problem-solving,
+                    and building useful digital experiences. This is where
+                    I share my journey, skills, and projects.
                 </p>
 
-                <h3>
-                    Student Academic Performance Assistant
-                </h3>
+                <div class="hero-actions">
 
-                <p>
-                    A C++ program concept that helps students
-                    calculate weighted assessment scores and GPA,
-                    and review academic results.
-                </p>
+                    <a class="btn btn-maroon" href="#projects">
+                        Explore My Projects ↗
+                    </a>
 
-                <span class="project-status">
-                    Coursework Project
-                </span>
+                    <a class="btn btn-outline" href="#contact">
+                        Get In Touch
+                    </a>
 
-                <div class="project-link">
-                    View Project →
                 </div>
 
             </div>
 
-        </a>
 
+            <!-- HERO ILLUSTRATION -->
 
+            <div class="hero-art" aria-label="Decorative portfolio illustration">
 
-        <!-- PROJECT 2: PAYNET -->
+                <div class="sun"></div>
 
-        <a href="projects/paynet.html"
-           class="project-card">
+                <div class="blob"></div>
 
-            <div class="project-icon">
-                📊
+                <div class="code-card">
+                    &lt;/&gt;
+                </div>
+
+                <div class="laptop">
+
+                    <div class="screen">
+
+                        <span>ALIA</span>
+
+                        <small>Dream · Learn · Create</small>
+
+                    </div>
+
+                    <div class="base"></div>
+
+                </div>
+
+                <div class="sparkle">✦</div>
+
+                <div class="sparkle two">✧</div>
+
             </div>
 
-            <div class="project-content">
+        </section>
 
-                <p class="tag">
-                    Data Engineering · Case Study
-                </p>
 
-                <h3>
-                    PayNet DuitNow Data Lifecycle
-                </h3>
+
+        <!-- ABOUT ME AND SKILLS SECTION -->
+
+        <section class="about-skills section" id="about">
+
+            <!-- ABOUT ME -->
+
+            <div class="about-text">
+
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+
+                <h2>About <span>Me</span></h2>
 
                 <p>
-                    An exploration of the data engineering
-                    lifecycle behind DuitNow, from data
-                    generation and storage to transformation
-                    and serving.
+                    Hi! I'm Aliaa, a Computer Science student at
+                    Universiti Teknologi Malaysia (UTM). I enjoy
+                    learning how technology works and using my
+                    knowledge to create practical solutions.
                 </p>
 
-                <span class="project-status">
-                    Academic Presentation
-                </span>
+                <p>
+                    I believe every project is an opportunity to
+                    learn something new, improve my skills, and
+                    turn ideas into reality.
+                </p>
 
-                <div class="project-link">
-                    View Project →
+            </div>
+
+
+            <!-- SKILLS -->
+
+            <div class="skills" id="skills">
+
+                <p class="eyebrow">WHAT I'M LEARNING</p>
+
+                <h2>My Skills</h2>
+
+                <div class="skill-list">
+
+                    <span>C++ Programming</span>
+                    <span>HTML &amp; CSS</span>
+                    <span>JavaScript</span>
+                    <span>Problem Solving</span>
+                    <span>Teamwork</span>
+                    <span>Data Engineering</span>
+
                 </div>
 
             </div>
 
-        </a>
+        </section>
 
 
 
-        <!-- PROJECT 3: PERSONAL PORTFOLIO -->
+        <!-- PROJECTS SECTION -->
 
-        <a href="projects/personal-portfolio.html"
-           class="project-card">
+        <section class="projects section" id="projects">
 
-            <div class="project-icon">
-                💻
-            </div>
+            <div class="section-heading">
 
-            <div class="project-content">
+                <div>
 
-                <p class="tag">
-                    HTML · CSS · JavaScript
-                </p>
+                    <p class="eyebrow">
+                        WHAT I'VE BEEN WORKING ON
+                    </p>
 
-                <h3>
-                    Personal Portfolio Website
-                </h3>
+                    <h2>
+                        Featured <span>Projects</span>
+                    </h2>
 
-                <p>
-                    A responsive website to introduce myself,
-                    highlight my skills, and showcase my
-                    learning journey and projects.
-                </p>
-
-                <span class="project-status">
-                    Personal Project
-                </span>
-
-                <div class="project-link">
-                    View Project →
                 </div>
 
+                <p class="heading-note">
+                    Learning by building, one project at a time.
+                </p>
+
             </div>
 
-        </a>
+
+            <!-- PROJECT CARDS -->
+
+            <div class="project-grid">
 
 
-    </div>
+                <!-- PROJECT 1: STUDENT ACADEMIC -->
 
-</section>
+                <a href="projects/student-academic.html"
+                   class="project-card">
 
-    <section class="contact section" id="contact">
-      <p class="eyebrow">LET'S CONNECT</p>
-      <h2>Have a project or idea?</h2>
-      <p>I'm always happy to learn, collaborate, and connect with others.</p>
-      <!-- Replace the email address below with your own email. -->
-      <a class="btn btn-yellow" href="mailto:your.email@example.com">Email Me ✉</a>
-      <div class="social-links">
-        <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
-      </div>
-    </section>
-  </main>
+                    <div class="project-icon blue">
+                        🎓
+                    </div>
 
-  <footer><p>© <span id="year"></span> Alia. Made with <span>♥</span> and curiosity.</p></footer>
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-    const menuToggle = document.getElementById("menuToggle");
-    const navLinks = document.getElementById("navLinks");
-    menuToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
-    navLinks.querySelectorAll("a").forEach(link =>
-      link.addEventListener("click", () => navLinks.classList.remove("open"))
-    );
-  </script>
+                    <div class="project-content">
+
+                        <p class="tag">
+                            C++ · Console Application
+                        </p>
+
+                        <h3>
+                            Student Academic Performance Assistant
+                        </h3>
+
+                        <p>
+                            A C++ program concept that helps students
+                            calculate weighted assessment scores and GPA,
+                            and review academic results.
+                        </p>
+
+                        <span class="project-status">
+                            Coursework Project
+                        </span>
+
+                        <div class="project-link">
+                            View Project →
+                        </div>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- PROJECT 2: PAYNET DUITNOW -->
+
+                <a href="projects/paynet.html"
+                   class="project-card">
+
+                    <div class="project-icon">
+                        📊
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="tag">
+                            Data Engineering · Case Study
+                        </p>
+
+                        <h3>
+                            PayNet DuitNow Data Lifecycle
+                        </h3>
+
+                        <p>
+                            An exploration of the data engineering
+                            lifecycle behind DuitNow, from data
+                            generation and storage to transformation
+                            and serving.
+                        </p>
+
+                        <span class="project-status">
+                            Academic Presentation
+                        </span>
+
+                        <div class="project-link">
+                            View Project →
+                        </div>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- PROJECT 3: PERSONAL PORTFOLIO -->
+
+                <a href="projects/personal-portfolio.html"
+                   class="project-card">
+
+                    <div class="project-icon">
+                        💻
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="tag">
+                            HTML · CSS · JavaScript
+                        </p>
+
+                        <h3>
+                            Personal Portfolio Website
+                        </h3>
+
+                        <p>
+                            A responsive website to introduce myself,
+                            highlight my skills, and showcase my
+                            learning journey and projects.
+                        </p>
+
+                        <span class="project-status">
+                            Personal Project
+                        </span>
+
+                        <div class="project-link">
+                            View Project →
+                        </div>
+
+                    </div>
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- CONTACT SECTION -->
+
+        <section class="contact section" id="contact">
+
+            <p class="eyebrow">LET'S CONNECT</p>
+
+            <h2>Have a project or idea?</h2>
+
+            <p>
+                I'm always happy to learn, collaborate,
+                and connect with others.
+            </p>
+
+            <!-- Replace with your own email -->
+
+            <a class="btn btn-yellow"
+               href="enol@gmail.com">
+
+                Email Me ✉
+
+            </a>
+
+
+            <!-- SOCIAL LINKS -->
+
+            <div class="social-links">
+
+                <a href="https://github.com/ainulalia"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    GitHub
+
+                </a>
+
+                <a href="https://www.linkedin.com/in/ainul-alia-b1736a443/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    LinkedIn
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © <span id="year"></span>
+            Aliaa. Made with <span>♥</span> and curiosity.
+        </p>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // Automatic current year
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+
+        // Mobile navigation
+
+        const menuToggle =
+            document.getElementById("menuToggle");
+
+        const navLinks =
+            document.getElementById("navLinks");
+
+
+        menuToggle.addEventListener("click", () => {
+
+            navLinks.classList.toggle("open");
+
+        });
+
+
+        // Close menu after clicking a link
+
+        navLinks.querySelectorAll("a").forEach(link => {
+
+            link.addEventListener("click", () => {
+
+                navLinks.classList.remove("open");
+
+            });
+
+        });
+
+    </script>
+
 </body>
+
 </html>
