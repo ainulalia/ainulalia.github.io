@@ -121,3 +121,32 @@ footer span { color: #ff8da6; }
   .project-grid { grid-template-columns: 1fr; }
   .contact { width: 90%; }
 }
+
+/* CLICKABLE PROJECT CARDS */
+
+.project-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+}
+
+.project-card h3 {
+    color: inherit;
+}
+
+.project-link {
+    margin-top: 18px;
+    font-weight: 600;
+    color: #a83250;
+}
+
+.project-card:hover .project-link {
+    text-decoration: underline;
+}
