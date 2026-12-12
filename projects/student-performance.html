@@ -1,16 +1,688 @@
+
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Student Academic Performance Assistant System | Ainul's Portfolio</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../project.css"></head>
-<body class="project-page"><header class="project-nav"><a href="../index.html" class="logo">✦ Ainul<span>.</span></a><a href="../index.html#projects" class="back-link">← Back to Projects</a></header>
-<main><section class="detail-hero"><div class="detail-hero-inner"><span class="detail-tag">C++ · Console Application · Coursework</span><h1>Student Academic Performance Assistant System</h1><p>A console-based C++ application concept designed to help students calculate assessment results, work out GPA, and review academic performance.</p><div class="detail-actions"><a class="btn btn-maroon" href="../index.html#projects">← Back to Portfolio</a></div></div></section>
-<div class="detail-layout"><div class="detail-main"><section class="detail-card"><h2>Project Overview</h2><p>The project focuses on creating a simple, menu-driven academic assistant. Users can enter assessment marks and subject information, then view calculated results through clear terminal output.</p></section>
-<section class="detail-card"><h2>Key Features / Main Sections</h2><ul>          <li>Weighted Assessment Score Calculator — calculates a total score based on assessment marks and lecturer-provided weightages.</li>
-          <li>GPA Calculator — accepts subject grades and credit hours, then calculates GPA using the grade-point mapping provided for the course.</li>
-          <li>Academic Results Review — provides a place to review saved academic records and results.</li></ul></section>
-<section class="detail-card"><h2>What I Learned</h2><ul>          <li>Using functions, selection statements, and loops to organise a menu-driven program.</li>
-          <li>Working with arrays to store subject names, grades, and credit hours.</li>
-          <li>Reading and writing academic records using text files.</li>
-          <li>Applying pointers as part of the program enhancement.</li></ul></section>
-<section class="detail-card"><h2>Project Preview</h2><div class="detail-placeholder"><div>🖼️<strong>Add your project screenshot here.</strong><span>Put the image in an images folder and replace this placeholder with an img tag.</span></div></div><p class="detail-note">Example: &lt;img src="../images/project-screenshot.png" alt="Project screenshot"&gt;</p></section>
-<section class="detail-card"><h2>Files &amp; Links</h2><p>Add links to your actual source code, report, slides, or GitHub repository here.</p><div class="detail-actions"><a class="btn btn-outline" href="mailto:your.email@example.com">Ask Me About This Project</a></div></section></div>
-<aside class="detail-sidebar"><section class="detail-card"><h2>Project Information</h2><div class="detail-meta"><div><strong>TECHNOLOGY / TOPIC</strong><span>C++</span></div><div><strong>MY ROLE</strong><span>Student coursework project</span></div><div><strong>DELIVERABLES</strong><span>C++ source code, pseudocode, flowcharts, and report</span></div><div><strong>STATUS</strong><span>Update as needed</span></div></div></section><section class="detail-card"><h2>More Projects</h2><p>Explore other work from my learning journey.</p><div class="detail-actions"><a class="btn btn-yellow" href="../index.html#projects">View All Projects</a></div></section></aside></div></main>
-<footer><p>© <span id="year"></span> Ainul. Made with <span>♥</span> and curiosity.</p></footer><script>document.getElementById("year").textContent=new Date().getFullYear();</script></body></html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Academic Performance Assistant | Aliaa's Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../project.css">
+
+    <style>
+
+        .project-page {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* PDF Viewer */
+
+        .pdf-container {
+            width: 100%;
+            margin-top: 25px;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid #e5e5e5;
+            background: #f5f5f5;
+        }
+
+        .pdf-container iframe {
+            width: 100%;
+            height: 650px;
+            border: none;
+            display: block;
+        }
+
+        /* YouTube Video */
+
+        .video-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 15px;
+            margin-top: 25px;
+            background: #000;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            border: none;
+        }
+
+        /* Source Code */
+
+        .code-container {
+            margin-top: 25px;
+            background: #1e1e2f;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .code-header {
+            padding: 15px 20px;
+            background: #292940;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .code-container pre {
+            padding: 20px;
+            margin: 0;
+            overflow-x: auto;
+            color: #e6e6e6;
+            font-size: 13px;
+            line-height: 1.8;
+            white-space: pre;
+        }
+
+        .code-container code {
+            font-family: monospace;
+        }
+
+        /* Feature Cards */
+
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .feature-item {
+            background: #fff8e8;
+            padding: 20px;
+            border-radius: 14px;
+        }
+
+        .feature-item h3 {
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .feature-item p {
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .resource-buttons {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        .resource-buttons a {
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+
+            .pdf-container iframe {
+                height: 450px;
+            }
+
+            .feature-list {
+                grid-template-columns: 1fr;
+            }
+
+            .code-container pre {
+                font-size: 11px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body class="project-page">
+
+    <!-- Navigation -->
+
+    <header class="project-nav">
+
+        <a href="../index.html" class="logo">
+            ✦ Ainul<span>.</span>
+        </a>
+
+        <a href="../index.html#projects" class="back-link">
+            ← Back to Projects
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+
+        <section class="detail-hero">
+
+            <div class="detail-hero-inner">
+
+                <span class="detail-tag">
+                    C++ · Programming · Academic Project
+                </span>
+
+                <h1>
+                    Student Academic Performance Assistant System
+                </h1>
+
+                <p>
+                    A console-based C++ application designed to help
+                    students calculate their academic performance,
+                    manage assessment marks and understand their GPA.
+                </p>
+
+                <div class="detail-actions">
+
+                    <a href="../index.html#projects"
+                       class="btn btn-maroon">
+                        ← Back to Portfolio
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Main Content -->
+
+        <div class="detail-layout">
+
+            <div class="detail-main">
+
+
+                <!-- Overview -->
+
+                <section class="detail-card">
+
+                    <h2>Project Overview</h2>
+
+                    <p>
+                        The Student Academic Performance Assistant
+                        System is a terminal-based application
+                        developed using the C++ programming language.
+                    </p>
+
+                    <p>
+                        This project aims to help students calculate
+                        and review their academic performance through
+                        several features, including weighted assessment
+                        score calculation, GPA calculation and
+                        academic results review.
+                    </p>
+
+                    <p>
+                        The project applies programming concepts such
+                        as functions, arrays, loops, conditional
+                        statements, pointers and file handling.
+                    </p>
+
+                </section>
+
+
+                <!-- Objectives -->
+
+                <section class="detail-card">
+
+                    <h2>Project Objectives</h2>
+
+                    <ul>
+
+                        <li>
+                            To develop a menu-driven C++ application
+                            for academic performance management.
+                        </li>
+
+                        <li>
+                            To calculate weighted assessment scores
+                            accurately.
+                        </li>
+
+                        <li>
+                            To calculate GPA based on grade points
+                            and credit hours.
+                        </li>
+
+                        <li>
+                            To apply functions, arrays, pointers
+                            and file handling.
+                        </li>
+
+                        <li>
+                            To improve programming and
+                            problem-solving skills.
+                        </li>
+
+                    </ul>
+
+                </section>
+
+
+                <!-- Features -->
+
+                <section class="detail-card">
+
+                    <h2>System Features</h2>
+
+                    <p>
+                        The system consists of several main features
+                        to support students in monitoring their
+                        academic performance.
+                    </p>
+
+                    <div class="feature-list">
+
+                        <div class="feature-item">
+
+                            <h3>📊 Weighted Assessment Score</h3>
+
+                            <p>
+                                Calculates overall assessment scores
+                                using marks and lecturer-specified
+                                weightage.
+                            </p>
+
+                        </div>
+
+                        <div class="feature-item">
+
+                            <h3>🎓 GPA Calculator</h3>
+
+                            <p>
+                                Calculates GPA using subject grades,
+                                grade points and credit hours.
+                            </p>
+
+                        </div>
+
+                        <div class="feature-item">
+
+                            <h3>📋 Academic Results Review</h3>
+
+                            <p>
+                                Allows students to review their
+                                academic performance and results.
+                            </p>
+
+                        </div>
+
+                        <div class="feature-item">
+
+                            <h3>💡 Additional Feature</h3>
+
+                            <p>
+                                Provides additional academic
+                                performance support.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Programming Concepts -->
+
+                <section class="detail-card">
+
+                    <h2>Programming Concepts Used</h2>
+
+                    <ul>
+
+                        <li>
+                            <strong>Functions:</strong>
+                            Dividing the program into reusable
+                            sections.
+                        </li>
+
+                        <li>
+                            <strong>Arrays:</strong>
+                            Storing multiple subjects, grades
+                            and credit hours.
+                        </li>
+
+                        <li>
+                            <strong>File Handling:</strong>
+                            Saving and retrieving academic records
+                            using text files.
+                        </li>
+
+                        <li>
+                            <strong>Pointers:</strong>
+                            Accessing and working with memory addresses.
+                        </li>
+
+                        <li>
+                            <strong>Control Structures:</strong>
+                            Applying selection and repetition
+                            statements.
+                        </li>
+
+                    </ul>
+
+                </section>
+
+
+                <!-- Learning Outcomes -->
+
+                <section class="detail-card">
+
+                    <h2>What I Learned</h2>
+
+                    <ul>
+
+                        <li>
+                            Improved my understanding of C++
+                            programming fundamentals.
+                        </li>
+
+                        <li>
+                            Learned how to organise programs
+                            using functions and arrays.
+                        </li>
+
+                        <li>
+                            Gained experience in handling academic
+                            data through file operations.
+                        </li>
+
+                        <li>
+                            Improved my debugging and
+                            problem-solving skills.
+                        </li>
+
+                        <li>
+                            Developed teamwork and collaboration
+                            skills through group project work.
+                        </li>
+
+                    </ul>
+
+                </section>
+
+
+                <!-- Report PDF -->
+
+                <section class="detail-card">
+
+                    <h2>Project Report</h2>
+
+                    <p>
+                        Explore the complete documentation of my
+                        Student Academic Performance Assistant System.
+                        The report includes the project background,
+                        objectives, feature descriptions, flowcharts,
+                        pseudocode and program implementation.
+                    </p>
+
+                    <div class="pdf-preview">
+
+                        <div class="pdf-icon">
+                            📄
+                        </div>
+
+                        <div class="pdf-info">
+
+                            <h3>Student Academic Report.pdf</h3>
+
+                            <p>
+                                Complete project report in PDF format.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="pdf-container">
+
+                        <iframe
+                            src="../files/Student%20Academic%20Report.pdf"
+                            title="Student Academic Project Report">
+                        </iframe>
+
+                    </div>
+
+                    <div class="resource-buttons">
+
+                        <a href="../files/Student%20Academic%20Report.pdf"
+                           target="_blank"
+                           rel="noopener"
+                           class="btn btn-yellow">
+                            📄 View Report
+                        </a>
+
+                        <a href="../files/Student%20Academic%20Report.pdf"
+                           download
+                           class="btn btn-maroon">
+                            ⬇ Download Report
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+                <!-- YouTube Video -->
+
+                <section class="detail-card">
+
+                    <h2>Project Demonstration Video</h2>
+
+                    <p>
+                        Watch the demonstration video to understand
+                        the Student Academic Performance Assistant
+                        System and its implementation.
+                    </p>
+
+                    <div class="video-container">
+
+                        <iframe
+                            src="https://www.youtube.com/embed/nqYmAnb1wMg"
+                            title="Student Academic Performance Assistant System Demonstration"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+
+                    </div>
+
+                    <p class="video-note">
+                        You can also watch the video directly on YouTube.
+                    </p>
+
+                    <div class="resource-buttons">
+
+                        <a href="https://youtu.be/nqYmAnb1wMg"
+                           target="_blank"
+                           rel="noopener"
+                           class="btn btn-outline">
+                            ▶ Watch on YouTube
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Full Source Code -->
+
+                <section class="detail-card">
+
+                    <h2>Full Source Code</h2>
+
+                    <p>
+                        Explore the complete C++ source code
+                        developed for this project. The source
+                        code is available for viewing and downloading.
+                    </p>
+
+                    <div class="code-container">
+
+                        <div class="code-header">
+
+                            <span>💻 full4.cpp</span>
+
+                            <span>C++</span>
+
+                        </div>
+
+                        <pre><code>
+/*
+Student Academic Performance Assistant System
+
+Programming Language: C++
+
+Source Code:
+full4.cpp
+
+The complete implementation is available
+through the View and Download buttons below.
+*/
+                        </code></pre>
+
+                    </div>
+
+                    <p class="video-note">
+                        The complete source code is provided in
+                        the original C++ file below.
+                    </p>
+
+                    <div class="resource-buttons">
+
+                        <a href="../files/full4.cpp"
+                           target="_blank"
+                           rel="noopener"
+                           class="btn btn-yellow">
+                            💻 View Full Source Code
+                        </a>
+
+                        <a href="../files/full4.cpp"
+                           download
+                           class="btn btn-maroon">
+                            ⬇ Download C++ Code
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+            </div>
+
+
+            <!-- Sidebar -->
+
+            <aside class="detail-sidebar">
+
+                <section class="detail-card">
+
+                    <h2>Project Information</h2>
+
+                    <div class="detail-meta">
+
+                        <div>
+                            <strong>PROJECT</strong>
+                            <span>
+                                Student Academic Performance Assistant System
+                            </span>
+                        </div>
+
+                        <div>
+                            <strong>LANGUAGE</strong>
+                            <span>C++</span>
+                        </div>
+
+                        <div>
+                            <strong>PROJECT TYPE</strong>
+                            <span>Group Coursework</span>
+                        </div>
+
+                        <div>
+                            <strong>MY ROLE</strong>
+                            <span>Student / Developer</span>
+                        </div>
+
+                        <div>
+                            <strong>TOOLS</strong>
+                            <span>VS Code</span>
+                        </div>
+
+                        <div>
+                            <strong>DELIVERABLES</strong>
+                            <span>Report, Video and Source Code</span>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <section class="detail-card">
+
+                    <h2>More Projects</h2>
+
+                    <p>
+                        Explore other projects from my learning journey.
+                    </p>
+
+                    <div class="detail-actions">
+
+                        <a href="../index.html#projects"
+                           class="btn btn-yellow">
+                            View All Projects
+                        </a>
+
+                    </div>
+
+                </section>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © <span id="year"></span>
+            Aliaa. Made with ♥ and curiosity.
+        </p>
+
+    </footer>
+
+
+    <script>
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+    </script>
+
+</body>
+</html>
