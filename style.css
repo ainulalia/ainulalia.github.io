@@ -150,3 +150,29 @@ footer span { color: #ff8da6; }
 .project-card:hover .project-link {
     text-decoration: underline;
 }
+/* PROJECT DETAIL PAGE */
+
+.project-page {
+    font-family: 'Poppins', sans-serif;
+}
+
+.project-nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.detail-hero {
+    padding: 80px 8%;
+}
+
+.detail-layout {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 30px;
+}
+
+.detail-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+}
