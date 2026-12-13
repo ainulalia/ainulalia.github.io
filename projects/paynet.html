@@ -1,109 +1,369 @@
-        grid-template-columns: 1fr;
-        width: min(760px, 90%);
-        margin-top: 38px;
-    }
 
-    .detail-sidebar {
-        position: static;
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        align-items: stretch;
-        gap: 18px;
-    }
+<!DOCTYPE html>
+<html lang="en">
 
-    .detail-sidebar .detail-card {
-        margin-bottom: 0;
-    }
-}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-/* MOBILE */
-@media (max-width: 600px) {
-    .project-nav {
-        min-height: 66px;
-        padding: 10px 5%;
-    }
+    <title>PayNet DuitNow Data Engineering Lifecycle | Aliaa's Portfolio</title>
 
-    .project-nav .logo {
-        font-size: 1.2rem;
-    }
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    .back-link {
-        padding: 8px 12px;
-        font-size: .73rem;
-    }
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    .detail-hero {
-        padding: 58px 6% 55px;
-    }
+    <!-- Connect CSS files -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../project.css">
 
-    .detail-hero h1 {
-        font-size: 2rem;
-        letter-spacing: -.5px;
-    }
+</head>
 
-    .detail-hero-inner > p {
-        font-size: .9rem;
-    }
+<body class="project-page">
 
-    .detail-tag {
-        font-size: .66rem;
-    }
+    <!-- Navigation -->
+    <header class="project-nav">
 
-    .detail-layout {
-        width: 92%;
-        margin: 28px auto 50px;
-        gap: 8px;
-    }
+        <a href="../index.html" class="logo">
+            ✦ Aliaa<span>.</span>
+        </a>
 
-    .detail-card {
-        padding: 22px 19px;
-        margin-bottom: 18px;
-        border-radius: 18px;
-    }
+        <a href="../index.html#projects" class="back-link">
+            ← Back to Projects
+        </a>
 
-    .detail-card h2 {
-        font-size: 1.16rem;
-    }
+    </header>
 
-    .detail-card p,
-    .detail-card li {
-        font-size: .87rem;
-    }
 
-    .detail-sidebar {
-        grid-template-columns: 1fr;
-        gap: 0;
-    }
+    <main>
 
-    .detail-sidebar .detail-card {
-        margin-bottom: 18px;
-    }
+        <!-- Hero Section -->
+        <section class="detail-hero">
 
-    .pdf-container iframe {
-        height: 430px;
-    }
+            <div class="detail-hero-inner">
 
-    .detail-actions {
-        align-items: stretch;
-    }
+                <span class="detail-tag">
+                    Data Engineering · Case Study · Presentation
+                </span>
 
-    .detail-actions .btn {
-        width: 100%;
-    }
+                <h1>
+                    PayNet DuitNow Data Engineering Lifecycle
+                </h1>
 
-    .pdf-preview {
-        align-items: flex-start;
-        padding: 13px;
-    }
-}
+                <p>
+                    An academic case study exploring how data moves
+                    through the data engineering lifecycle in a
+                    real-time payment ecosystem such as DuitNow.
+                </p>
 
-/* REDUCED MOTION */
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        transition-duration: .01ms !important;
-        animation-duration: .01ms !important;
-    }
-}
+                <div class="detail-actions">
+
+                    <a href="../index.html#projects"
+                       class="btn btn-maroon">
+                        ← Back to Portfolio
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Main Content -->
+        <div class="detail-layout">
+
+            <div class="detail-main">
+
+                <!-- Project Overview -->
+                <section class="detail-card">
+
+                    <h2>Project Overview</h2>
+
+                    <p>
+                        This project focuses on the Data Engineering
+                        Lifecycle using PayNet DuitNow as a real-world
+                        Malaysian digital payment case study.
+                    </p>
+
+                    <p>
+                        The presentation explains how data is generated,
+                        stored, ingested, transformed and served to
+                        support digital payment services.
+                    </p>
+
+                </section>
+
+
+                <!-- Key Features -->
+                <section class="detail-card">
+
+                    <h2>Key Features / Main Sections</h2>
+
+                    <ul>
+
+                        <li>
+                            <strong>Generation:</strong>
+                            Data is created when users make transactions
+                            or interact with payment services.
+                        </li>
+
+                        <li>
+                            <strong>Storage:</strong>
+                            Transaction-related data is kept in suitable
+                            data storage systems.
+                        </li>
+
+                        <li>
+                            <strong>Ingestion:</strong>
+                            Data is collected and moved into processing
+                            systems.
+                        </li>
+
+                        <li>
+                            <strong>Transformation:</strong>
+                            Data is cleaned, organised and prepared
+                            for further use.
+                        </li>
+
+                        <li>
+                            <strong>Serving:</strong>
+                            Processed data is made available for
+                            applications, reporting and analytics.
+                        </li>
+
+                    </ul>
+
+                </section>
+
+
+                <!-- Learning Outcomes -->
+                <section class="detail-card">
+
+                    <h2>What I Learned</h2>
+
+                    <ul>
+
+                        <li>
+                            Understanding the five main stages of
+                            the data engineering lifecycle.
+                        </li>
+
+                        <li>
+                            Connecting data engineering concepts
+                            with a real-world Malaysian service.
+                        </li>
+
+                        <li>
+                            Improving my presentation and communication
+                            skills.
+                        </li>
+
+                        <li>
+                            Understanding how data supports reliable
+                            digital services.
+                        </li>
+
+                    </ul>
+
+                </section>
+
+
+                <!-- PDF Slides -->
+                <section class="detail-card">
+
+                    <h2>Project Slides / PDF Presentation</h2>
+
+                    <p>
+                        Explore my PayNet DuitNow Data Engineering
+                        Lifecycle presentation below. You can read
+                        the slides directly on this website.
+                    </p>
+
+                    <div class="pdf-preview">
+
+                        <div class="pdf-icon">
+                            📄
+                        </div>
+
+                        <div class="pdf-info">
+
+                            <h3>PayNet DuitNow.pdf</h3>
+
+                            <p>
+                                Presentation slides in PDF format.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Embedded PDF Viewer -->
+                    <div class="pdf-container">
+
+                        <iframe
+                            src="../files/PayNet%20DuitNow.pdf"
+                            title="PayNet DuitNow PDF Slides"
+                            width="100%"
+                            height="650px">
+                        </iframe>
+
+                    </div>
+
+                    <div class="detail-actions">
+
+                        <a href="../files/PayNet%20DuitNow.pdf"
+                           target="_blank"
+                           rel="noopener"
+                           class="btn btn-yellow">
+
+                            📄 View Full PDF
+
+                        </a>
+
+                        <a href="../files/PayNet%20DuitNow.pdf"
+                           download
+                           class="btn btn-maroon">
+
+                            ⬇ Download Slides
+
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+                <!-- YouTube Video -->
+                <section class="detail-card">
+
+                    <h2>PayNet DuitNow Video</h2>
+
+                    <p>
+                        Watch my PayNet DuitNow video presentation
+                        to learn more about the digital payment
+                        ecosystem and its data engineering lifecycle.
+                    </p>
+
+                    <!-- YouTube Embedded Video -->
+                    <div class="video-container">
+
+                        <iframe
+                            src="https://www.youtube.com/embed/Cb35gHfhuDg"
+                            title="PayNet DuitNow Video"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+
+                    </div>
+
+                    <p class="video-note">
+                        You can watch the video directly
+                        on this website or open it on YouTube.
+                    </p>
+
+                    <div class="detail-actions">
+
+                        <a href="https://youtu.be/Cb35gHfhuDg"
+                           target="_blank"
+                           rel="noopener"
+                           class="btn btn-outline">
+
+                            ▶ Watch on YouTube
+
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+            </div>
+
+
+            <!-- Sidebar -->
+            <aside class="detail-sidebar">
+
+                <!-- Project Information -->
+                <section class="detail-card">
+
+                    <h2>Project Information</h2>
+
+                    <div class="detail-meta">
+
+                        <div>
+                            <strong>TOPIC</strong>
+                            <span>Data Engineering Lifecycle</span>
+                        </div>
+
+                        <div>
+                            <strong>CASE STUDY</strong>
+                            <span>PayNet DuitNow</span>
+                        </div>
+
+                        <div>
+                            <strong>MY ROLE</strong>
+                            <span>Student / Case Study Presenter</span>
+                        </div>
+
+                        <div>
+                            <strong>DELIVERABLES</strong>
+                            <span>PDF Slides and YouTube Video</span>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- More Projects -->
+                <section class="detail-card">
+
+                    <h2>More Projects</h2>
+
+                    <p>
+                        Explore other projects from my learning journey.
+                    </p>
+
+                    <div class="detail-actions">
+
+                        <a href="../index.html#projects"
+                           class="btn btn-yellow">
+
+                            View All Projects
+
+                        </a>
+
+                    </div>
+
+                </section>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © <span id="year"></span>
+            Aliaa. Made with ♥ and curiosity.
+        </p>
+
+    </footer>
+
+
+    <!-- Current Year -->
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>
