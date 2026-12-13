@@ -489,5 +489,31 @@ body.project-page {
         animation-duration: 0.01ms !important;
     }
 }
+/* PROJECT DETAIL PAGE */
+
+.project-page {
+    font-family: 'Poppins', sans-serif;
+}
+
+.project-nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.detail-hero {
+    padding: 80px 8%;
+}
+
+.detail-layout {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 30px;
+}
+
+.detail-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+}
 </body>
 </html>
