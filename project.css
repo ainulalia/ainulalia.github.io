@@ -515,5 +515,25 @@ body.project-page {
     padding: 30px;
     border-radius: 20px;
 }
+
+/* Project Preview Image */
+.project-preview {
+    width: 100%;
+    max-width: 650px;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.project-preview img {
+    display: block;
+    width: 100%;
+    max-height: 400px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 15px;
+}
+
 </body>
 </html>
