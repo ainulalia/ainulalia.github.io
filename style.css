@@ -174,24 +174,23 @@ a {
   margin-top: 20px;
 }
 
-/* PROFILE IMAGE - SMALLER SIZE */
+/* PROFILE IMAGE */
 
 .hero .hero-art {
   width: 100%;
-  height: 390px;
+  height: 350px;
   min-width: 0;
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: visible;
-  border-radius: 0;
   background: transparent;
 }
 
 .hero .profile-frame {
-  width: 260px;
-  height: 320px;
+  width: 220px;
+  height: 270px;
   max-width: 85%;
   overflow: hidden;
   border-radius: 48% 48% 25px 25px;
@@ -221,7 +220,7 @@ a {
 
 .hero .profile-caption {
   position: absolute;
-  bottom: 15px;
+  bottom: 5px;
   left: 50%;
   transform: translateX(-50%);
   white-space: nowrap;
@@ -237,6 +236,24 @@ a {
 
 .hero .profile-caption span {
   color: #e5b94b;
+}
+
+.hero .profile-caption strong {
+  display: block;
+}
+
+.hero .profile-caption small {
+  display: block;
+  font-size: 11px;
+}
+
+.hero .profile-sparkle {
+  position: absolute;
+  right: 15%;
+  bottom: 25%;
+  font-size: 30px;
+  color: #e5b94b;
+  z-index: 2;
 }
 
 /* ABOUT ME AND SKILLS */
@@ -532,13 +549,13 @@ footer span {
   }
 
   .hero .hero-art {
-    height: 350px;
+    height: 310px;
     margin-top: 15px;
   }
 
   .hero .profile-frame {
-    width: 240px;
-    height: 300px;
+    width: 200px;
+    height: 250px;
   }
 
   .about-skills {
@@ -566,16 +583,26 @@ footer span {
   }
 
   .hero .hero-art {
-    height: 320px;
+    height: 280px;
   }
 
   .hero .profile-frame {
-    width: 220px;
-    height: 270px;
+    width: 180px;
+    height: 225px;
   }
 
   .hero .profile-decoration {
     right: 15px;
+  }
+
+  .hero .profile-caption {
+    bottom: 0;
+    padding: 8px 16px;
+    font-size: 11px;
+  }
+
+  .hero .profile-caption small {
+    font-size: 10px;
   }
 
   .section-heading {
