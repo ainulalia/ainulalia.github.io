@@ -515,5 +515,29 @@ body.project-page {
     padding: 30px;
     border-radius: 20px;
 }
+
+/* FIX: Project Preview Image Too Large */
+
+.project-page .project-preview {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+    margin: 20px auto !important;
+}
+
+.project-page .project-preview img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: 450px !important;
+    object-fit: contain !important;
+    box-sizing: border-box !important;
+    margin: 0 auto !important;
+    border-radius: 12px;
+}
 </body>
 </html>
