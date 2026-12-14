@@ -586,81 +586,98 @@ footer span {
     margin: 20px auto;
     border-radius: 12px;
 }
+
 /* HERO PROFILE IMAGE */
 
-.hero-art {
+.hero .hero-art {
     position: relative;
+    flex: 1;
+    min-width: 0;
+    min-height: 420px;
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: 420px;
 }
 
-.profile-decoration {
+.hero .profile-decoration {
     position: absolute;
-    width: 340px;
-    height: 340px;
-    background: #f4d03f;
-    border-radius: 50%;
-    opacity: 0.35;
-}
-
-.profile-image {
-    position: relative;
     width: 300px;
-    height: 350px;
-    border-radius: 150px 150px 35px 35px;
-    overflow: hidden;
-    border: 8px solid white;
-    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
-    z-index: 1;
+    height: 300px;
+    background: #f4d03f;
+    opacity: 0.25;
+    border-radius: 50%;
 }
 
-.profile-image img {
+.hero .profile-image {
+    position: relative;
+    z-index: 1;
+    width: 280px;
+    height: 330px;
+    overflow: hidden;
+    border: 7px solid white;
+    border-radius: 150px 150px 30px 30px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+}
+
+.hero .profile-image img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center;
 }
 
-.profile-caption {
+.hero .profile-caption {
     position: absolute;
+    z-index: 2;
     bottom: 15px;
     right: 0;
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 10px;
     background: white;
-    padding: 14px 20px;
-    border-radius: 15px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
-    z-index: 2;
+    padding: 12px 18px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
 }
 
-.profile-caption span {
-    font-size: 25px;
-    color: #d4a017;
-}
-
-.profile-caption strong,
-.profile-caption small {
+.hero .profile-caption strong,
+.hero .profile-caption small {
     display: block;
 }
 
-.profile-caption strong {
+.hero .profile-caption strong {
     color: #153e75;
 }
 
-.profile-caption small {
-    color: #777;
+.hero .profile-caption small {
     font-size: 11px;
+    color: #777;
 }
 
-.profile-sparkle {
+.hero .profile-sparkle {
     position: absolute;
-    top: 35px;
-    right: 40px;
-    font-size: 45px;
+    top: 30px;
+    right: 35px;
+    font-size: 35px;
     color: #d4a017;
 }
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+    .hero .hero-art {
+        min-height: 350px;
+    }
+
+    .hero .profile-image {
+        width: 230px;
+        height: 280px;
+    }
+
+    .hero .profile-decoration {
+        width: 250px;
+        height: 250px;
+    }
+}
+
 }
