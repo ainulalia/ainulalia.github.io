@@ -575,5 +575,16 @@ footer span {
   .contact {
     width: 90%;
   }
-
+  
+/* Project Files Image */
+.detail-placeholder img {
+    width: 100%;
+    max-width: 500px;
+    height: 300px;
+    object-fit: contain;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+  
 }
