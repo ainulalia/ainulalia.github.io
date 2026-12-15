@@ -621,4 +621,30 @@ footer span {
     width: 90%;
   }
 
+/* COMING SOON PROJECT */
+
+.coming-soon-card {
+    cursor: default;
+    border: 1px solid #f1e6c5;
+}
+
+.coming-soon-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+.coming-soon-card .project-status {
+    background: #fff2bd;
+    color: #806000;
+}
+
+.coming-soon-card .project-link {
+    color: #a17a16;
+    font-size: .85rem;
+}
+
+.coming-soon-card:hover .project-link {
+    text-decoration: none;
+}
+
 }
