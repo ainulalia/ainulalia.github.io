@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
 :root {
@@ -39,7 +40,9 @@ a {
   margin: auto;
 }
 
-/* NAVIGATION BAR */
+/* ========================================
+   NAVIGATION BAR
+======================================== */
 
 .navbar {
   min-height: 76px;
@@ -87,9 +90,12 @@ a {
   border: 0;
   background: none;
   font-size: 1.7rem;
+  cursor: pointer;
 }
 
-/* HERO SECTION */
+/* ========================================
+   HERO SECTION
+======================================== */
 
 .hero {
   min-height: 560px;
@@ -255,7 +261,9 @@ a {
   z-index: 2;
 }
 
-/* ABOUT ME AND SKILLS */
+/* ========================================
+   ABOUT ME AND SKILLS
+======================================== */
 
 .about-skills {
   display: grid;
@@ -307,11 +315,9 @@ a {
   color: var(--maroon);
 }
 
-
-
 /* ========================================
    EDUCATION SECTION
-   Pastel Blue, Yellow & Maroon Theme
+   Pastel Blue, Yellow & Maroon
 ======================================== */
 
 .education-section {
@@ -319,8 +325,6 @@ a {
   margin: auto;
   padding: 80px 0 75px;
 }
-
-/* SECTION HEADING */
 
 .education-section .section-heading {
   display: block;
@@ -376,7 +380,7 @@ a {
   box-shadow: 0 14px 30px rgba(21, 62, 117, .12);
 }
 
-/* UTM CARD - PASTEL BLUE */
+/* UTM */
 
 .education-card:nth-child(1) {
   background: linear-gradient(135deg, #eaf2ff 0%, #f7f9ff 62%, #ffffff 100%);
@@ -384,7 +388,7 @@ a {
   border-left: 5px solid var(--blue);
 }
 
-/* MATRICULATION CARD - PASTEL YELLOW */
+/* MATRICULATION */
 
 .education-card:nth-child(2) {
   background: linear-gradient(135deg, #fff6d8 0%, #fffaf0 62%, #ffffff 100%);
@@ -392,7 +396,7 @@ a {
   border-left: 5px solid var(--yellow);
 }
 
-/* SPM CARD - PASTEL MAROON */
+/* SPM */
 
 .education-card:nth-child(3) {
   background: linear-gradient(135deg, #f9edf1 0%, #fff8fa 62%, #ffffff 100%);
@@ -400,7 +404,7 @@ a {
   border-left: 5px solid var(--maroon);
 }
 
-/* EDUCATION ICON / INSTITUTION LOGO */
+/* EDUCATION ICON */
 
 .education-icon {
   flex: 0 0 58px;
@@ -578,81 +582,9 @@ a {
   transform: translateY(-2px);
 }
 
-/* EDUCATION RESPONSIVE */
-
-@media (max-width: 768px) {
-  .education-section {
-    padding: 65px 0 55px;
-  }
-
-  .education-card {
-    padding: 20px;
-    gap: 16px;
-  }
-
-  .cgpa-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 540px) {
-  .education-section .section-heading h2 {
-    font-size: 1.9rem;
-  }
-
-  .education-card {
-    padding: 17px;
-    gap: 12px;
-  }
-
-  .education-icon {
-    flex-basis: 46px;
-    width: 46px;
-    height: 46px;
-    font-size: 1.2rem;
-    border-radius: 12px;
-  }
-
-  .education-content h3 {
-    font-size: .95rem;
-  }
-
-  .education-content h4 {
-    font-size: .8rem;
-  }
-
-  .education-content p {
-    font-size: .78rem;
-  }
-
-  .cgpa-item strong {
-    font-size: 1.25rem;
-  }
-
-  .matriculation-results {
-    padding: 12px;
-  }
-
-  .subject-tags span {
-    font-size: .67rem;
-    padding: 6px 10px;
-  }
-}
-
-@media (max-width: 380px) {
-  .education-card {
-    flex-direction: column;
-  }
-
-  .education-icon {
-    flex-basis: 48px;
-    width: 48px;
-    height: 48px;
-  }
-}
-
-
-/* PROJECTS SECTION */
+/* ========================================
+   PROJECTS SECTION
+======================================== */
 
 .projects {
   padding-top: 95px;
@@ -678,8 +610,6 @@ a {
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
-
-/* PROJECT CARDS */
 
 .project-card {
   display: block;
@@ -765,7 +695,35 @@ a {
   text-decoration: underline;
 }
 
-/* CONTACT SECTION */
+/* COMING SOON PROJECT */
+
+.coming-soon-card {
+  cursor: default;
+  border: 1px solid #f1e6c5;
+}
+
+.coming-soon-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.coming-soon-card .project-status {
+  background: #fff2bd;
+  color: #806000;
+}
+
+.coming-soon-card .project-link {
+  color: #a17a16;
+  font-size: .85rem;
+}
+
+.coming-soon-card:hover .project-link {
+  text-decoration: none;
+}
+
+/* ========================================
+   CONTACT SECTION
+======================================== */
 
 .contact {
   text-align: center;
@@ -805,7 +763,9 @@ a {
   text-decoration: underline;
 }
 
-/* FOOTER */
+/* ========================================
+   FOOTER
+======================================== */
 
 footer {
   text-align: center;
@@ -819,7 +779,9 @@ footer span {
   color: #ff8da6;
 }
 
-/* PROJECT DETAIL PAGE */
+/* ========================================
+   PROJECT DETAIL PAGE
+======================================== */
 
 .project-page {
   font-family: 'Poppins', sans-serif;
@@ -846,8 +808,6 @@ footer span {
   border-radius: 20px;
 }
 
-/* PROJECT FILES IMAGE */
-
 .detail-placeholder img {
   width: 100%;
   max-width: 500px;
@@ -858,7 +818,9 @@ footer span {
   border-radius: 12px;
 }
 
-/* TABLET AND MOBILE RESPONSIVE */
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
 
 @media (max-width: 800px) {
 
@@ -909,12 +871,30 @@ footer span {
   }
 
   .project-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
 
+  .education-section {
+    padding: 65px 0 55px;
+  }
+
+  .education-card {
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .cgpa-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .detail-layout {
+    grid-template-columns: 1fr;
+  }
 }
 
-/* SMALL MOBILE */
+/* ========================================
+   SMALL MOBILE RESPONSIVE
+======================================== */
 
 @media (max-width: 540px) {
 
@@ -949,6 +929,10 @@ footer span {
     font-size: 10px;
   }
 
+  .about-skills {
+    padding: 23px;
+  }
+
   .section-heading {
     display: block;
   }
@@ -965,30 +949,79 @@ footer span {
     width: 90%;
   }
 
-/* COMING SOON PROJECT */
+  .education-section .section-heading h2 {
+    font-size: 1.9rem;
+  }
 
-.coming-soon-card {
-    cursor: default;
-    border: 1px solid #f1e6c5;
+  .education-card {
+    padding: 17px;
+    gap: 12px;
+  }
+
+  .education-icon {
+    flex-basis: 46px;
+    width: 46px;
+    height: 46px;
+    font-size: 1.2rem;
+    border-radius: 12px;
+  }
+
+  .education-content h3 {
+    font-size: .95rem;
+  }
+
+  .education-content h4 {
+    font-size: .8rem;
+  }
+
+  .education-content p {
+    font-size: .78rem;
+  }
+
+  .cgpa-item strong {
+    font-size: 1.25rem;
+  }
+
+  .matriculation-results {
+    padding: 12px;
+  }
+
+  .subject-tags span {
+    font-size: .67rem;
+    padding: 6px 10px;
+  }
+
+  .detail-hero {
+    padding: 45px 5%;
+  }
+
+  .detail-card {
+    padding: 20px;
+  }
 }
 
-.coming-soon-card:hover {
-    transform: translateY(-4px);
-    box-shadow: var(--shadow);
-}
+/* ========================================
+   EXTRA SMALL MOBILE
+======================================== */
 
-.coming-soon-card .project-status {
-    background: #fff2bd;
-    color: #806000;
-}
+@media (max-width: 380px) {
 
-.coming-soon-card .project-link {
-    color: #a17a16;
-    font-size: .85rem;
-}
+  .education-card {
+    flex-direction: column;
+  }
 
-.coming-soon-card:hover .project-link {
-    text-decoration: none;
-}
+  .education-icon {
+    flex-basis: 48px;
+    width: 48px;
+    height: 48px;
+  }
 
+  .hero h1 {
+    font-size: 2.7rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
