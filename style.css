@@ -309,80 +309,150 @@ a {
 }
 
 
+
 /* ========================================
    EDUCATION SECTION
+   Pastel Blue, Yellow & Maroon Theme
 ======================================== */
 
 .education-section {
   width: min(1120px, 90%);
   margin: auto;
-  padding-top: 90px;
-  padding-bottom: 85px;
+  padding: 100px 0 90px;
 }
+
+/* SECTION HEADING */
 
 .education-section .section-heading {
   display: block;
   text-align: center;
-  margin-bottom: 45px;
+  margin-bottom: 50px;
 }
 
 .education-section .section-label {
+  display: inline-block;
   color: var(--maroon);
   font-size: .75rem;
   font-weight: 700;
   letter-spacing: 2px;
+  margin-bottom: 8px;
 }
 
 .education-section .section-heading h2 {
-  font-size: 2rem;
+  font-size: 2.3rem;
   color: var(--navy);
-  margin: 5px 0 10px;
+  margin: 5px 0 12px;
 }
 
 .education-section .section-heading p {
   color: var(--muted);
   font-size: .9rem;
+  max-width: 580px;
+  margin: auto;
 }
 
-/* EDUCATION CARDS */
+/* EDUCATION CONTAINER */
 
 .education-container {
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 28px;
 }
+
+/* GENERAL EDUCATION CARD */
 
 .education-card {
   display: flex;
-  gap: 24px;
-  padding: 30px;
-  background: var(--white);
-  border-radius: 20px;
-  border-left: 5px solid var(--yellow);
+  align-items: flex-start;
+  gap: 25px;
+  padding: 32px;
+  border-radius: 24px;
+  position: relative;
+  overflow: hidden;
   box-shadow: var(--shadow);
-  transition: transform .3s ease,
-              box-shadow .3s ease;
+  transition: transform .3s ease, box-shadow .3s ease;
+  border: 1px solid transparent;
 }
 
 .education-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 18px 35px rgba(21, 62, 117, .14);
+  transform: translateY(-7px);
+  box-shadow: 0 20px 40px rgba(21, 62, 117, .15);
+}
+
+/* UTM CARD - PASTEL BLUE */
+
+.education-card:nth-child(1) {
+  background: linear-gradient(
+    135deg,
+    #e5f0ff 0%,
+    #f5f8ff 60%,
+    #ffffff 100%
+  );
+  border-color: #cbdcf4;
+  border-left: 6px solid var(--blue);
+}
+
+/* MATRICULATION CARD - PASTEL YELLOW */
+
+.education-card:nth-child(2) {
+  background: linear-gradient(
+    135deg,
+    #fff4c9 0%,
+    #fffaf0 60%,
+    #ffffff 100%
+  );
+  border-color: #f3e3a1;
+  border-left: 6px solid var(--yellow);
+}
+
+/* SPM CARD - PASTEL MAROON */
+
+.education-card:nth-child(3) {
+  background: linear-gradient(
+    135deg,
+    #f8e8ed 0%,
+    #fff7f8 60%,
+    #ffffff 100%
+  );
+  border-color: #efd2dc;
+  border-left: 6px solid var(--maroon);
 }
 
 /* EDUCATION ICON */
 
 .education-icon {
-  min-width: 58px;
-  height: 58px;
+  flex-shrink: 0;
+  width: 68px;
+  height: 68px;
   display: grid;
   place-items: center;
-  background: #fff2bd;
-  color: var(--navy);
-  border-radius: 15px;
-  font-size: 1.5rem;
+  border-radius: 20px;
+  font-size: 1.8rem;
+  box-shadow: 0 6px 15px rgba(21, 62, 117, .08);
 }
 
-/* EDUCATION INFORMATION */
+/* UTM ICON */
+
+.education-card:nth-child(1) .education-icon {
+  background: #c9ddf8;
+  color: var(--navy);
+}
+
+/* MATRICULATION ICON */
+
+.education-card:nth-child(2) .education-icon {
+  background: #ffe58a;
+  color: #806000;
+}
+
+/* SPM ICON */
+
+.education-card:nth-child(3) .education-icon {
+  background: #edc4d1;
+  color: var(--maroon);
+}
+
+/* EDUCATION CONTENT */
 
 .education-content {
   flex: 1;
@@ -390,7 +460,7 @@ a {
 }
 
 .education-date {
-  display: block;
+  display: inline-block;
   color: var(--muted);
   font-size: .8rem;
   font-weight: 600;
@@ -401,23 +471,24 @@ a {
   display: inline-block;
   background: #e5f5e9;
   color: #267342;
-  padding: 5px 12px;
+  padding: 5px 13px;
   border-radius: 20px;
   font-size: .68rem;
   font-weight: 700;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .education-content h3 {
   color: var(--navy);
-  font-size: 1.15rem;
+  font-size: 1.2rem;
+  line-height: 1.5;
   margin-bottom: 6px;
 }
 
 .education-content h4 {
   color: var(--blue);
   font-size: .92rem;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .education-content p {
@@ -429,14 +500,20 @@ a {
 /* MATRICULATION RESULTS */
 
 .matriculation-results {
-  margin-top: 22px;
+  margin-top: 25px;
+  padding: 22px;
+  background: rgba(255, 255, 255, .75);
+  border: 1px solid #f1dfa0;
+  border-radius: 18px;
 }
 
 .matriculation-results h5 {
   color: var(--navy);
   font-size: .9rem;
-  margin-bottom: 13px;
+  margin-bottom: 15px;
 }
+
+/* GPA GRID */
 
 .cgpa-grid {
   display: grid;
@@ -445,11 +522,21 @@ a {
 }
 
 .cgpa-item {
-  background: #f5f8fc;
-  padding: 16px 10px;
-  border-radius: 12px;
+  padding: 17px 10px;
+  border-radius: 15px;
   text-align: center;
-  border-bottom: 3px solid var(--yellow);
+  background: #fff2bd;
+  border: 1px solid #f4df8d;
+  transition: transform .25s ease;
+}
+
+.cgpa-item:nth-child(even) {
+  background: #e8f0fb;
+  border-color: #d2e0f4;
+}
+
+.cgpa-item:hover {
+  transform: translateY(-5px);
 }
 
 .cgpa-item span {
@@ -457,6 +544,7 @@ a {
   color: var(--muted);
   font-size: .72rem;
   margin-bottom: 5px;
+  font-weight: 600;
 }
 
 .cgpa-item strong {
@@ -472,31 +560,48 @@ a {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-top: 16px;
+  margin-top: 17px;
 }
 
 .subject-tags span {
-  padding: 8px 14px;
+  padding: 9px 15px;
   background: #e8f0fb;
   color: var(--navy);
   border-radius: 22px;
   font-size: .75rem;
   font-weight: 600;
-  border: 1px solid #dce5f1;
+  border: 1px solid #d5e3f5;
+  transition: transform .2s ease;
 }
 
 .subject-tags span:nth-child(even) {
   background: #fff2bd;
   color: #6e5700;
+  border-color: #f3e3a1;
 }
 
-/* EDUCATION RESPONSIVE */
+.subject-tags span:nth-child(3n) {
+  background: #f5e4e9;
+  color: var(--maroon);
+  border-color: #efd2dc;
+}
+
+.subject-tags span:hover {
+  transform: translateY(-3px);
+}
+
+/* ========================================
+   EDUCATION RESPONSIVE
+======================================== */
 
 @media (max-width: 768px) {
 
   .education-section {
-    padding-top: 65px;
-    padding-bottom: 60px;
+    padding: 70px 0 60px;
+  }
+
+  .education-card {
+    padding: 25px;
   }
 
   .cgpa-grid {
@@ -507,15 +612,20 @@ a {
 
 @media (max-width: 540px) {
 
+  .education-section .section-heading h2 {
+    font-size: 1.9rem;
+  }
+
   .education-card {
     padding: 20px;
     gap: 15px;
   }
 
   .education-icon {
-    min-width: 45px;
-    height: 45px;
-    font-size: 1.2rem;
+    width: 48px;
+    height: 48px;
+    font-size: 1.25rem;
+    border-radius: 14px;
   }
 
   .education-content h3 {
@@ -526,11 +636,38 @@ a {
     font-size: .82rem;
   }
 
+  .education-content p {
+    font-size: .8rem;
+  }
+
   .cgpa-item strong {
     font-size: 1.4rem;
   }
 
+  .matriculation-results {
+    padding: 15px;
+  }
+
+  .subject-tags span {
+    font-size: .7rem;
+    padding: 7px 11px;
+  }
+
 }
+
+@media (max-width: 380px) {
+
+  .education-card {
+    flex-direction: column;
+  }
+
+  .education-icon {
+    width: 50px;
+    height: 50px;
+  }
+
+}
+
 
 /* PROJECTS SECTION */
 
