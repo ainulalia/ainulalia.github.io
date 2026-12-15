@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -15,15 +16,16 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
     <!-- NAVIGATION BAR -->
-
     <header class="navbar">
 
         <a class="logo" href="#home">✦ aliaa<span>.</span></a>
@@ -33,22 +35,19 @@
         </button>
 
         <nav id="navLinks">
-
             <a href="#home">Home</a>
             <a href="#about">About me</a>
             <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
-
         </nav>
 
     </header>
 
-
     <main>
 
         <!-- HOME / HERO SECTION -->
-
         <section class="hero section" id="home">
 
             <div class="hero-copy">
@@ -83,42 +82,36 @@
 
             </div>
 
+            <!-- HERO PROFILE IMAGE -->
+            <div class="hero-art">
 
+                <div class="profile-decoration">✦</div>
 
-<!-- HERO PROFILE IMAGE -->
+                <div class="profile-frame">
+                    <img src="images/alia-profile.png"
+                         alt="Aliaa - Computer Science Student">
+                </div>
 
-<div class="hero-art">
+                <div class="profile-caption">
+                    <span>✦</span>
 
-    <div class="profile-decoration">✦</div>
+                    <div>
+                        <strong>ALIA</strong>
+                        <small>Dream · Learn · Create</small>
+                    </div>
+                </div>
 
-    <div class="profile-frame">
-        <img src="images/alia-profile.png"
-             alt="Aliaa - Computer Science Student">
-    </div>
+                <div class="profile-sparkle">✧</div>
 
-    <div class="profile-caption">
-        <span>✦</span>
-        <div>
-            <strong>ALIA</strong>
-            <small>Dream · Learn · Create</small>
-        </div>
-    </div>
-
-    <div class="profile-sparkle">✧</div>
-
-</div>
-
+            </div>
 
         </section>
 
 
-
         <!-- ABOUT ME AND SKILLS SECTION -->
-
         <section class="about-skills section" id="about">
 
             <!-- ABOUT ME -->
-
             <div class="about-text">
 
                 <p class="eyebrow">A LITTLE ABOUT ME</p>
@@ -140,9 +133,7 @@
 
             </div>
 
-
             <!-- SKILLS -->
-
             <div class="skills" id="skills">
 
                 <p class="eyebrow">WHAT I'M LEARNING</p>
@@ -150,139 +141,174 @@
                 <h2>My Skills</h2>
 
                 <div class="skill-list">
-
                     <span>C++ Programming</span>
                     <span>HTML &amp; CSS</span>
                     <span>JavaScript</span>
                     <span>Problem Solving</span>
                     <span>Teamwork</span>
                     <span>Data Engineering</span>
-
                 </div>
 
             </div>
 
         </section>
 
-         <!-- ========================= EDUCATION SECTION ========================== -->
 
-    <section class="education-section" id="education">
+        <!-- =========================
+             EDUCATION SECTION
+        ========================== -->
+        <section class="education-section" id="education">
 
-        <div class="section-heading">
+            <div class="section-heading">
 
-            <span class="section-label">MY ACADEMIC JOURNEY</span>
+                <span class="section-label">MY ACADEMIC JOURNEY</span>
 
-            <h2>Education</h2>
+                <h2>Education</h2>
 
-            <p>
-                My educational background, academic journey
-                and achievements.
-            </p>
-
-        </div>
-
-
-        <div class="education-container">
-
-
-            <!-- UNIVERSITY -->
-
-            <div class="education-card">
-
-                <div class="education-icon">
-                    <i class="fas fa-graduation-cap"></i>
-                </div>
-
-                <div class="education-content">
-
-                    <span class="education-date">
-                        2026 – Present
-                    </span>
-
-                    <span class="education-tag">
-                        CURRENTLY STUDYING
-                    </span>
-
-                    <h3>
-                        Universiti Teknologi Malaysia (UTM)
-                    </h3>
-
-                    <h4>
-                        Bachelor of Computer Science in Data
-                        Engineering with Honours
-                    </h4>
-
-                    <p>
-                        Currently pursuing a degree in Data
-                        Engineering, developing knowledge and
-                        practical skills in programming, database
-                        management, data processing and technology.
-                    </p>
-
-                </div>
+                <p>
+                    My educational background, academic journey
+                    and achievements.
+                </p>
 
             </div>
 
+            <div class="education-container">
 
-            <!-- MATRICULATION -->
+                <!-- UNIVERSITY -->
+                <div class="education-card">
 
-            <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
 
-                <div class="education-icon">
-                    <i class="fas fa-book-open"></i>
+                    <div class="education-content">
+
+                        <span class="education-date">
+                            2026 – Present
+                        </span>
+
+                        <span class="education-tag">
+                            CURRENTLY STUDYING
+                        </span>
+
+                        <h3>
+                            Universiti Teknologi Malaysia (UTM)
+                        </h3>
+
+                        <h4>
+                            Bachelor of Computer Science in Data
+                            Engineering with Honours
+                        </h4>
+
+                        <p>
+                            Currently pursuing a degree in Data
+                            Engineering, developing knowledge and
+                            practical skills in programming, database
+                            management, data processing and technology.
+                        </p>
+
+                    </div>
+
                 </div>
 
-                <div class="education-content">
 
-                    <span class="education-date">
-                        2024 – 2026
-                    </span>
+                <!-- MATRICULATION -->
+                <div class="education-card">
 
-                    <h3>
-                        Melaka Matriculation College
-                    </h3>
+                    <div class="education-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
 
-                    <h4>
-                        Physical Science Stream
-                    </h4>
+                    <div class="education-content">
 
-                    <p>
-                        Completed the Physical Science stream,
-                        gaining foundational knowledge in scientific
-                        principles, analytical thinking and
-                        problem-solving.
-                    </p>
+                        <span class="education-date">
+                            2024 – 2026
+                        </span>
 
+                        <h3>
+                            Melaka Matriculation College
+                        </h3>
 
-                    <!-- MATRICULATION RESULTS -->
+                        <h4>
+                            Physical Science Stream
+                        </h4>
 
-                    <div class="matriculation-results">
+                        <p>
+                            Completed the Physical Science stream,
+                            gaining foundational knowledge in scientific
+                            principles, analytical thinking and
+                            problem-solving.
+                        </p>
 
-                        <h5>
-                            Academic Results
-                        </h5>
+                        <!-- MATRICULATION RESULTS -->
+                        <div class="matriculation-results">
 
-                        <div class="cgpa-grid">
+                            <h5>Academic Results</h5>
 
-                            <div class="cgpa-item">
-                                <span>Semester 1</span>
-                                <strong>4.00</strong>
+                            <div class="cgpa-grid">
+
+                                <div class="cgpa-item">
+                                    <span>Semester 1</span>
+                                    <strong>4.00</strong>
+                                </div>
+
+                                <div class="cgpa-item">
+                                    <span>Semester 2</span>
+                                    <strong>3.92</strong>
+                                </div>
+
+                                <div class="cgpa-item">
+                                    <span>Semester 3</span>
+                                    <strong>4.00</strong>
+                                </div>
+
+                                <div class="cgpa-item">
+                                    <span>Semester 4</span>
+                                    <strong>4.00</strong>
+                                </div>
+
                             </div>
 
-                            <div class="cgpa-item">
-                                <span>Semester 2</span>
-                                <strong>3.92</strong>
-                            </div>
+                        </div>
 
-                            <div class="cgpa-item">
-                                <span>Semester 3</span>
-                                <strong>4.00</strong>
-                            </div>
+                    </div>
 
-                            <div class="cgpa-item">
-                                <span>Semester 4</span>
-                                <strong>4.00</strong>
-                            </div>
+                </div>
+
+
+                <!-- SECONDARY SCHOOL -->
+                <div class="education-card">
+
+                    <div class="education-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+
+                    <div class="education-content">
+
+                        <span class="education-date">
+                            2019 – 2023
+                        </span>
+
+                        <h3>
+                            SMK Bandar Tasik Kesuma
+                        </h3>
+
+                        <h4>
+                            Sijil Pelajaran Malaysia (SPM)
+                        </h4>
+
+                        <p>
+                            Completed secondary education with a focus
+                            on science and computing-related subjects.
+                        </p>
+
+                        <!-- SPM SUBJECTS -->
+                        <div class="subject-tags">
+
+                            <span>Chemistry</span>
+                            <span>Physics</span>
+                            <span>Additional Mathematics</span>
+                            <span>Computer Science</span>
 
                         </div>
 
@@ -292,60 +318,10 @@
 
             </div>
 
-
-            <!-- SECONDARY SCHOOL -->
-
-            <div class="education-card">
-
-                <div class="education-icon">
-                    <i class="fas fa-school"></i>
-                </div>
-
-                <div class="education-content">
-
-                    <span class="education-date">
-                        2019 – 2023
-                    </span>
-
-                    <h3>
-                        SMK Bandar Tasik Kesuma
-                    </h3>
-
-                    <h4>
-                        Sijil Pelajaran Malaysia (SPM)
-                    </h4>
-
-                    <p>
-                        Completed secondary education with a focus
-                        on science and computing-related subjects.
-                    </p>
-
-
-                    <!-- SPM SUBJECTS -->
-
-                    <div class="subject-tags">
-
-                        <span>Chemistry</span>
-
-                        <span>Physics</span>
-
-                        <span>Additional Mathematics</span>
-
-                        <span>Computer Science</span>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
+        </section>
 
 
         <!-- PROJECTS SECTION -->
-
         <section class="projects section" id="projects">
 
             <div class="section-heading">
@@ -370,13 +346,11 @@
 
 
             <!-- PROJECT CARDS -->
-
             <div class="project-grid">
 
-
                 <!-- PROJECT 1: STUDENT ACADEMIC -->
-
-                <a href="projects/student-academic.html">
+                <a href="projects/student-academic.html"
+                   class="project-card">
 
                     <div class="project-icon blue">
                         🎓
@@ -411,9 +385,7 @@
                 </a>
 
 
-
                 <!-- PROJECT 2: PAYNET DUITNOW -->
-
                 <a href="projects/paynet.html"
                    class="project-card">
 
@@ -451,9 +423,7 @@
                 </a>
 
 
-
                 <!-- PROJECT 3: PERSONAL PORTFOLIO -->
-
                 <a href="projects/personal-portfolio.html"
                    class="project-card">
 
@@ -488,8 +458,9 @@
                     </div>
 
                 </a>
-                                <!-- PROJECT 4: SMART LIBRARY -->
 
+
+                <!-- PROJECT 4: SMART LIBRARY -->
                 <div class="project-card coming-soon-card">
 
                     <div class="project-icon blue">
@@ -525,14 +496,51 @@
 
                 </div>
 
+
+                <!-- PROJECT 5: DESIGN THINKING REPORT -->
+                <a href="projects/design-thinking.html"
+                   class="project-card">
+
+                    <div class="project-icon maroon">
+                        💡
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="tag">
+                            Design Thinking · Academic Report
+                        </p>
+
+                        <h3>
+                            Design Thinking Project Report
+                        </h3>
+
+                        <p>
+                            A documentation of the design thinking process,
+                            including problem identification, user research,
+                            ideation, prototyping and testing to develop
+                            innovative solutions.
+                        </p>
+
+                        <span class="project-status">
+                            Academic Project
+                        </span>
+
+                        <div class="project-link">
+                            View Project →
+                        </div>
+
+                    </div>
+
+                </a>
+
             </div>
+            <!-- END PROJECT GRID -->
 
         </section>
 
 
-
         <!-- CONTACT SECTION -->
-
         <section class="contact section" id="contact">
 
             <p class="eyebrow">LET'S CONNECT</p>
@@ -544,32 +552,25 @@
                 and connect with others.
             </p>
 
-            <!-- Replace with your own email -->
-
+            <!-- EMAIL -->
             <a class="btn btn-yellow"
-             href="mailto:ainulalia05@gmail.com">
-             Email Me ✉
+               href="mailto:ainulalia05@gmail.com">
+                Email Me ✉
             </a>
 
-
             <!-- SOCIAL LINKS -->
-
             <div class="social-links">
 
                 <a href="https://github.com/ainulalia"
                    target="_blank"
                    rel="noopener noreferrer">
-
                     GitHub
-
                 </a>
 
                 <a href="https://www.linkedin.com/in/ainul-alia-b1736a443/"
                    target="_blank"
                    rel="noopener noreferrer">
-
                     LinkedIn
-
                 </a>
 
             </div>
@@ -579,9 +580,7 @@
     </main>
 
 
-
     <!-- FOOTER -->
-
     <footer>
 
         <p>
@@ -592,41 +591,31 @@
     </footer>
 
 
-
     <!-- JAVASCRIPT -->
-
     <script>
 
         // Automatic current year
-
         document.getElementById("year").textContent =
             new Date().getFullYear();
 
 
         // Mobile navigation
-
         const menuToggle =
             document.getElementById("menuToggle");
 
         const navLinks =
             document.getElementById("navLinks");
 
-
         menuToggle.addEventListener("click", () => {
-
             navLinks.classList.toggle("open");
-
         });
 
 
         // Close menu after clicking a link
-
         navLinks.querySelectorAll("a").forEach(link => {
 
             link.addEventListener("click", () => {
-
                 navLinks.classList.remove("open");
-
             });
 
         });
@@ -634,5 +623,4 @@
     </script>
 
 </body>
-
 </html>
