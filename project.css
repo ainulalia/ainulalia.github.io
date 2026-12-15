@@ -1,10 +1,14 @@
 
 /* =========================================
-   ALIAA'S PORTFOLIO - PROJECT DETAIL PAGE
+   ALIAA'S PORTFOLIO
+   PROJECT & EDUCATION DETAIL PAGE
    Theme: Pastel Blue, Yellow, White & Maroon
 ========================================= */
 
-/* GENERAL */
+/* =========================================
+   1. GENERAL
+========================================= */
+
 * {
     box-sizing: border-box;
 }
@@ -30,7 +34,10 @@ body.project-page {
     width: 100%;
 }
 
-/* NAVIGATION */
+/* =========================================
+   2. NAVIGATION
+========================================= */
+
 .project-nav {
     width: 100%;
     min-height: 75px;
@@ -65,7 +72,10 @@ body.project-page {
     transform: translateX(-4px);
 }
 
-/* HERO SECTION */
+/* =========================================
+   3. PROJECT HERO
+========================================= */
+
 .detail-hero {
     width: 100%;
     padding: 85px 8%;
@@ -113,7 +123,10 @@ body.project-page {
     font-size: 1.05rem;
 }
 
-/* BUTTONS */
+/* =========================================
+   4. BUTTONS
+========================================= */
+
 .detail-actions {
     display: flex;
     flex-wrap: wrap;
@@ -174,7 +187,10 @@ body.project-page {
     background: #eaf4ff;
 }
 
-/* MAIN CONTENT LAYOUT */
+/* =========================================
+   5. PROJECT MAIN LAYOUT
+========================================= */
+
 .detail-layout {
     width: 88%;
     max-width: 1200px;
@@ -189,7 +205,10 @@ body.project-page {
     min-width: 0;
 }
 
-/* CONTENT CARDS */
+/* =========================================
+   6. PROJECT CONTENT CARDS
+========================================= */
+
 .detail-card {
     background: #ffffff;
     padding: 30px;
@@ -246,7 +265,10 @@ body.project-page {
     color: #2f65a5;
 }
 
-/* SIDEBAR */
+/* =========================================
+   7. PROJECT SIDEBAR
+========================================= */
+
 .detail-sidebar {
     display: flex;
     flex-direction: column;
@@ -266,6 +288,7 @@ body.project-page {
 }
 
 /* PROJECT INFORMATION */
+
 .detail-meta {
     display: flex;
     flex-direction: column;
@@ -297,7 +320,10 @@ body.project-page {
     font-weight: 500;
 }
 
-/* PDF PREVIEW */
+/* =========================================
+   8. PDF PREVIEW
+========================================= */
+
 .pdf-preview {
     display: flex;
     align-items: center;
@@ -333,6 +359,7 @@ body.project-page {
 }
 
 /* PDF VIEWER */
+
 .pdf-container {
     width: 100%;
     margin-top: 20px;
@@ -349,7 +376,10 @@ body.project-page {
     border: none;
 }
 
-/* YOUTUBE VIDEO */
+/* =========================================
+   9. YOUTUBE VIDEO
+========================================= */
+
 .video-container {
     width: 100%;
     margin-top: 20px;
@@ -375,122 +405,9 @@ body.project-page {
     margin-top: 13px !important;
 }
 
-/* FOOTER */
-.project-page footer {
-    width: 100%;
-    text-align: center;
-    padding: 25px 15px;
-    margin-top: 40px;
-    background: #ffffff;
-    border-top: 1px solid #e6eef9;
-}
-
-.project-page footer p {
-    color: #8292a7;
-    font-size: 0.88rem;
-    margin: 0;
-}
-
-/* TABLET */
-@media screen and (max-width: 900px) {
-    .detail-layout {
-        grid-template-columns: 1fr;
-        width: 90%;
-    }
-
-    .detail-sidebar {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        align-items: stretch;
-    }
-
-    .detail-hero {
-        padding: 65px 6%;
-    }
-}
-
-/* MOBILE */
-@media screen and (max-width: 600px) {
-    .project-nav {
-        min-height: 65px;
-        padding: 12px 5%;
-    }
-
-    .project-nav .logo {
-        font-size: 1.2rem;
-    }
-
-    .back-link {
-        font-size: 0.78rem;
-    }
-
-    .detail-hero {
-        padding: 55px 5%;
-    }
-
-    .detail-hero h1 {
-        font-size: 1.8rem;
-    }
-
-    .detail-hero p {
-        font-size: 0.9rem;
-    }
-
-    .detail-layout {
-        width: 92%;
-        margin: 30px auto;
-        gap: 10px;
-    }
-
-    .detail-card {
-        padding: 22px 19px;
-        margin-bottom: 18px;
-        border-radius: 17px;
-    }
-
-    .detail-card h2 {
-        font-size: 1.15rem;
-    }
-
-    .detail-card p,
-    .detail-card li {
-        font-size: 0.88rem;
-    }
-
-    .detail-sidebar {
-        grid-template-columns: 1fr;
-        gap: 0;
-    }
-
-    .detail-actions {
-        align-items: stretch;
-    }
-
-    .detail-actions .btn {
-        width: 100%;
-    }
-
-    .pdf-container iframe {
-        height: 430px;
-    }
-
-    .pdf-preview {
-        padding: 13px;
-    }
-}
-
-/* ACCESSIBILITY */
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        transition-duration: 0.01ms !important;
-        animation-duration: 0.01ms !important;
-    }
-}
-
-/* PROJECT PREVIEW IMAGE - FINAL FIX */
+/* =========================================
+   10. PROJECT PREVIEW IMAGE
+========================================= */
 
 .project-page .detail-main .detail-card .project-preview {
     width: 100%;
@@ -504,7 +421,6 @@ body.project-page {
     padding: 10px;
     background: #f3f8ff;
     border-radius: 15px;
-    box-sizing: border-box;
 }
 
 .project-page .detail-main .detail-card .project-preview img {
@@ -519,11 +435,9 @@ body.project-page {
 }
 
 /* =========================================
-   EDUCATION DETAIL SECTION
-   Theme: Pastel Blue, Yellow, White & Maroon
+   11. EDUCATION HERO
 ========================================= */
 
-/* EDUCATION HERO */
 .education-hero {
     width: 100%;
     padding: 85px 8%;
@@ -533,7 +447,6 @@ body.project-page {
         #eaf4ff 48%,
         #fff3c4 100%
     );
-    text-align: center;
     position: relative;
     overflow: hidden;
 }
@@ -541,6 +454,7 @@ body.project-page {
 .education-hero-inner {
     max-width: 1100px;
     margin: auto;
+    text-align: center;
 }
 
 .education-tag {
@@ -560,6 +474,7 @@ body.project-page {
     font-size: clamp(2rem, 4vw, 3.2rem);
     font-weight: 800;
     line-height: 1.25;
+    max-width: 900px;
     margin: 0 auto 20px;
 }
 
@@ -570,7 +485,10 @@ body.project-page {
     font-size: 1.05rem;
 }
 
-/* EDUCATION MAIN LAYOUT */
+/* =========================================
+   12. EDUCATION MAIN LAYOUT
+========================================= */
+
 .education-layout {
     width: 88%;
     max-width: 1200px;
@@ -585,7 +503,10 @@ body.project-page {
     min-width: 0;
 }
 
-/* EDUCATION CARD */
+/* =========================================
+   13. EDUCATION CARDS
+========================================= */
+
 .education-card {
     background: #ffffff;
     padding: 30px;
@@ -624,6 +545,7 @@ body.project-page {
 }
 
 /* EDUCATION HEADER */
+
 .education-header {
     display: flex;
     justify-content: space-between;
@@ -655,6 +577,7 @@ body.project-page {
 }
 
 /* EDUCATION ICON */
+
 .education-icon {
     width: 58px;
     height: 58px;
@@ -669,10 +592,16 @@ body.project-page {
 }
 
 /* EDUCATION DETAILS */
+
 .education-details {
     margin-top: 20px;
     padding-top: 18px;
     border-top: 1px solid #e6eef9;
+}
+
+.education-details h3 {
+    color: #153e75;
+    margin-bottom: 12px;
 }
 
 .education-details ul {
@@ -690,7 +619,10 @@ body.project-page {
     color: #e4bd35;
 }
 
-/* MATRICULATION RESULTS */
+/* =========================================
+   14. EDUCATION ACADEMIC RESULTS
+========================================= */
+
 .matriculation-results {
     background: #f0f6ff;
     border: 1px solid #dce9fa;
@@ -704,7 +636,8 @@ body.project-page {
     margin: 0 0 17px;
 }
 
-/* SEMESTER GPA GRID */
+/* GPA GRID */
+
 .cgpa-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -723,6 +656,7 @@ body.project-page {
 .cgpa-item:hover {
     transform: translateY(-4px);
     border-color: #f4d03f;
+    box-shadow: 0 7px 16px rgba(21, 62, 117, 0.07);
 }
 
 .cgpa-item span {
@@ -739,6 +673,7 @@ body.project-page {
 }
 
 /* SUBJECT TAGS */
+
 .subject-tags {
     display: flex;
     flex-wrap: wrap;
@@ -757,7 +692,10 @@ body.project-page {
     font-weight: 500;
 }
 
-/* EDUCATION SIDEBAR */
+/* =========================================
+   15. EDUCATION SIDEBAR
+========================================= */
+
 .education-sidebar {
     display: flex;
     flex-direction: column;
@@ -768,6 +706,7 @@ body.project-page {
 .education-sidebar .education-card {
     background: #fffdf4;
     border: 1px solid #f3e8bd;
+    margin-bottom: 0;
 }
 
 .education-sidebar .education-card h2 {
@@ -775,17 +714,18 @@ body.project-page {
     border-left-color: #f4d03f;
 }
 
-/* EDUCATION INFORMATION */
+/* EDUCATION META */
+
 .education-meta {
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 16px;
 }
 
 .education-meta > div {
     display: flex;
     flex-direction: column;
-    padding-bottom: 12px;
+    padding-bottom: 13px;
     border-bottom: 1px solid #eee5cc;
 }
 
@@ -807,6 +747,7 @@ body.project-page {
 }
 
 /* EDUCATION HIGHLIGHT */
+
 .education-highlight {
     background: #fff3c4;
     border-radius: 15px;
@@ -825,7 +766,8 @@ body.project-page {
     margin: 0;
 }
 
-/* EDUCATION BUTTONS */
+/* EDUCATION ACTIONS */
+
 .education-actions {
     display: flex;
     flex-wrap: wrap;
@@ -834,62 +776,132 @@ body.project-page {
     margin-top: 25px;
 }
 
-/* TABLET */
+/* =========================================
+   16. FOOTER
+========================================= */
+
+.project-page footer {
+    width: 100%;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+    background: #ffffff;
+    border-top: 1px solid #e6eef9;
+}
+
+.project-page footer p {
+    color: #8292a7;
+    font-size: 0.88rem;
+    margin: 0;
+}
+
+/* =========================================
+   17. TABLET RESPONSIVE
+========================================= */
+
 @media screen and (max-width: 900px) {
+
+    .detail-layout,
     .education-layout {
         grid-template-columns: 1fr;
         width: 90%;
     }
 
+    .detail-sidebar,
     .education-sidebar {
         display: grid;
         grid-template-columns: 1fr 1fr;
         align-items: stretch;
     }
 
+    .detail-hero,
     .education-hero {
         padding: 65px 6%;
     }
 }
 
-/* MOBILE */
+/* =========================================
+   18. MOBILE RESPONSIVE
+========================================= */
+
 @media screen and (max-width: 600px) {
+
+    .project-nav {
+        min-height: 65px;
+        padding: 12px 5%;
+    }
+
+    .project-nav .logo {
+        font-size: 1.2rem;
+    }
+
+    .back-link {
+        font-size: 0.78rem;
+    }
+
+    .detail-hero,
     .education-hero {
         padding: 55px 5%;
     }
 
+    .detail-hero h1,
     .education-hero h1 {
         font-size: 1.8rem;
     }
 
+    .detail-hero p,
     .education-hero p {
         font-size: 0.9rem;
     }
 
+    .detail-layout,
     .education-layout {
         width: 92%;
         margin: 30px auto;
         gap: 10px;
     }
 
+    .detail-card,
     .education-card {
         padding: 22px 19px;
         margin-bottom: 18px;
         border-radius: 17px;
     }
 
+    .detail-card h2,
     .education-card h2 {
         font-size: 1.15rem;
     }
 
+    .detail-card p,
+    .detail-card li,
     .education-card p,
     .education-details li {
         font-size: 0.88rem;
     }
 
+    .detail-sidebar,
     .education-sidebar {
         grid-template-columns: 1fr;
         gap: 0;
+    }
+
+    .detail-actions,
+    .education-actions {
+        align-items: stretch;
+    }
+
+    .detail-actions .btn,
+    .education-actions .btn {
+        width: 100%;
+    }
+
+    .pdf-container iframe {
+        height: 430px;
+    }
+
+    .pdf-preview {
+        padding: 13px;
     }
 
     .education-header {
@@ -908,23 +920,19 @@ body.project-page {
     .cgpa-item strong {
         font-size: 1.15rem;
     }
-
-    .education-actions {
-        align-items: stretch;
-    }
-
-    .education-actions .btn {
-        width: 100%;
-    }
 }
 
-/* ACCESSIBILITY */
+/* =========================================
+   19. ACCESSIBILITY
+========================================= */
+
 @media (prefers-reduced-motion: reduce) {
-    .education-card,
-    .cgpa-item {
-        transition: none !important;
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
 }
-
-</body>
-</html>
